@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e9"><title>字間 — 單字練習</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="index.html"><span class="brand-mark">字</span><span>字間<span class="brand-en">WORDSPACE</span></span></a><div class="top-actions"><span class="date-label" id="todayLabel"></span><a class="button button-quiet" href="manage.html">管理單字 <span aria-hidden="true">↗</span></a></div></header>
+  <main class="study-shell">
+    <section class="welcome"><div><p class="eyebrow">DAILY WORD PRACTICE</p><h1>今天，記住一個新詞。</h1><p class="muted">慢慢翻開，讓每個字都留下印象。</p></div><div class="progress-block"><span id="progressText">01 / 01</span><div class="progress-track"><span id="progressBar"></span></div><span class="progress-caption">今日進度</span></div></section>
+    <section class="card-stage" aria-label="單字卡片練習"><button class="flip-card" id="flashcard" type="button" aria-label="翻開單字卡片"><span class="card-inner"><span class="card-face card-front"><span class="card-topline"><span class="pill"><i></i> 今日單字</span><span class="card-number" id="cardNumber">01</span></span><span class="front-center"><span class="word-pronunciation" id="frontPos">WORD OF THE DAY</span><span class="front-word" id="frontWord">serendipity</span><span class="tap-hint"><span class="tap-icon">↻</span> 點擊卡片查看解釋</span></span><span class="card-bottomline"><span>WORDSPACE · VOCABULARY</span><span id="frontCount">01 — 01</span></span></span><span class="card-face card-back"><span class="card-topline"><span class="pill"><i></i> 單字解說</span><span class="card-number" id="backNumber">01</span></span><span class="back-content"><span class="back-word" id="backWord">serendipity</span><span class="back-pron" id="backPron">/ˌser.ənˈdɪp.ə.ti/</span><span class="translation" id="backTranslation">意外發現珍奇事物的才能；機緣巧合</span><span class="detail-grid"><span class="detail-item"><span class="detail-label">詞性</span><span id="backPos">名詞 · noun</span></span><span class="detail-item"><span class="detail-label">字根分析</span><span id="backRoot">serendipity — 偶然發現美好事物的能力</span></span></span><span class="example-box"><span class="detail-label">例句 · EXAMPLE</span><span class="example-text" id="backExample">Finding this little bookshop was pure serendipity.</span><span class="example-translation" id="backExampleTranslation">找到這間小書店，純粹是意外的驚喜。</span></span></span><span class="card-bottomline"><span>點擊卡片返回正面</span><span>WORDSPACE · VOCABULARY</span></span></span></span></button></section>
+    <nav class="study-controls" aria-label="卡片控制"><button class="round-control" id="prevButton" type="button" aria-label="上一個單字">←</button><button class="button button-primary" id="nextButton" type="button"><span>下一個單字</span><span aria-hidden="true">→</span></button><button class="round-control" id="shuffleButton" type="button" aria-label="隨機排序">⌘</button></nav>
+    <p class="keyboard-hint">小提示　使用 <kbd>←</kbd> <kbd>→</kbd> 切換單字，按 <kbd>空白鍵</kbd> 翻卡</p>
+  </main><footer class="page-footer"><span>留一點時間，給新的詞彙。</span><span>MADE FOR CURIOUS MINDS <span class="footer-dot">✳</span></span></footer>
+</body></html>
